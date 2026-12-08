@@ -2,7 +2,6 @@
 
 from dataclasses import dataclass
 
-
 @dataclass(frozen=True)
 class SearchResult:
     """Одна найденная статья Википедии."""
@@ -13,5 +12,5 @@ class SearchResult:
 
     @property
     def article_url(self) -> str:
-        """Ссылка на статью по её pageid."""
+        """Ссылка на статью по её page_id."""
         return f"https://ru.wikipedia.org/w/index.php?curid={self.page_id}"

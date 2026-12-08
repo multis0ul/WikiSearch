@@ -4,12 +4,10 @@ from typing import Sequence
 
 from models import SearchResult
 
-
 class ConsoleView:
-    """Формирует человекочитаемый вывод в консоль."""
 
     def show_welcome(self) -> None:
-        print("=== Поиск по Википедии ===")
+        print("=== Поиск в Википедии ===")
 
     def show_message(self, message: str) -> None:
         print(message)

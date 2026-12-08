@@ -4,13 +4,11 @@ from urllib.parse import quote_plus
 
 import requests
 
-
 class WikipediaApiError(Exception):
     """Исключение, возникающее при ошибках обращения к API Википедии."""
 
-
 class WikipediaApiClient:
-    """Клиент для выполнения HTTP-запросов к MediaWiki API."""
+    """Клиент для выполнения HTTP-запросов."""
 
     BASE_URL = "https://ru.wikipedia.org/w/api.php"
     TIMEOUT_SECONDS = 10
@@ -18,11 +16,10 @@ class WikipediaApiClient:
 
     def fetch_raw(self, query: str) -> dict:
         """Выполняет поисковый запрос и возвращает сырой JSON-ответ (dict).
-
         :param query: Поисковый запрос пользователя.
         :raises WikipediaApiError: При сетевой ошибке или невалидном JSON.
         """
-        # Выполняем percent-encoding (URL Encoding) для запроса
+        # Выполняем URL Encoding для запроса
         encoded_query = quote_plus(query)
 
         url = (

@@ -1,5 +1,3 @@
-"""Точка входа: связывает этапы 1–5 в единый сценарий."""
-
 import sys
 
 from api_client import WikipediaApiClient, WikipediaApiError
@@ -8,9 +6,9 @@ from console_view import ConsoleView
 from input_handler import InputHandler
 from parser import ResponseParserError, SearchResponseParser
 
-
 def run() -> int:
     """Запускает один цикл поиска. Возвращает код выхода."""
+
     view = ConsoleView()
     input_handler = InputHandler()
     api_client = WikipediaApiClient()
@@ -61,7 +59,6 @@ def run() -> int:
 
     view.show_message(f'Открываю статью "{selected.title}" в браузере.')
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(run())

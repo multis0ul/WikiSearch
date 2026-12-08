@@ -2,10 +2,8 @@
 
 import webbrowser
 
-
 class BrowserOpenerError(Exception):
     """Не удалось открыть страницу в браузере."""
-
 
 class BrowserOpener:
     """Открывает URL статьи в браузере по умолчанию."""

@@ -8,10 +8,8 @@ from models import SearchResult
 
 _TAG_RE = re.compile(r"<[^>]+>")
 
-
 class ResponseParserError(Exception):
     """Некорректная структура ответа API."""
-
 
 class SearchResponseParser:
     """Преобразует сырой JSON от Википедии в список SearchResult."""
